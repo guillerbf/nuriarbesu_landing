@@ -1,0 +1,96 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Global base styles */
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply font-lato text-base antialiased;
+    margin: 0;
+    padding: 0;
+  }
+
+  /* Increase base font size on desktop for better readability */
+  @media (min-width: 1200px) {
+    body {
+      font-size: 18px;
+    }
+  }
+
+  h1 {
+    @apply font-inter font-bold text-5xl;
+    line-height: 1.1em;
+    letter-spacing: -0.04em;
+  }
+
+  h2 {
+    @apply font-inter font-bold text-4xl;
+    line-height: 1.4em;
+    letter-spacing: -0.04em;
+    margin-bottom: 40px;
+  }
+
+  h3 {
+    @apply font-inter font-bold text-3xl;
+    line-height: 1.4em;
+    letter-spacing: -0.04em;
+    margin-bottom: 40px;
+  }
+
+  h5 {
+    @apply font-inter font-bold text-lg;
+    line-height: 1.4em;
+    letter-spacing: -0.04em;
+    margin-bottom: 40px;
+  }
+
+  p {
+    @apply font-inter text-base;
+    line-height: 1.6em;
+    letter-spacing: -0.02em;
+    margin-bottom: 20px;
+  }
+}
+
+/* Custom component styles */
+@layer components {
+  .btn-primary {
+    @apply bg-button-primary text-white rounded-sm px-32 py-12 text-base font-lato;
+    @apply hover:bg-button-primary-hover transition-colors duration-normal;
+    height: 40px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .btn-primary:disabled {
+    @apply opacity-50 cursor-not-allowed;
+  }
+
+  .section-container {
+    @apply w-full flex flex-col items-center justify-center;
+  }
+
+  .content-wrapper {
+    @apply w-full max-w-lg px-20 tablet:px-32;
+  }
+}
+
+/* Utility classes */
+@layer utilities {
+  .text-lato-regular {
+    @apply font-lato font-normal;
+  }
+
+  .text-lato-bold {
+    @apply font-lato font-bold;
+  }
+
+  .text-lato-italic {
+    @apply font-lato italic;
+  }
+}

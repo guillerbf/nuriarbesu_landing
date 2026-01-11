@@ -1,0 +1,398 @@
+{
+  "site": {
+    "title": "Nuria Arbesú | Trauma Center Trauma Sensitive Yoga",
+    "productionUrl": "https://nuriarbesu.framer.website/",
+    "defaultLocale": "en",
+    "locales": ["en", "es"]
+  },
+  "locales": {
+    "en": {
+      "navigation": {
+        "logo": "Nuria Arbesú",
+        "links": [
+          {
+            "label": "About",
+            "href": "/about"
+          },
+          {
+            "label": "Services",
+            "href": "/#services"
+          }
+        ],
+        "ctaButton": {
+          "text": "Contact me",
+          "href": "https://tally.so/r/waoGxE",
+          "openInNewTab": true
+        }
+      },
+      "pages": {
+        "home": {
+          "path": "/",
+          "sections": {
+            "hero": {
+              "headline": "Embodied practices to support you",
+              "ctaButton": {
+                "text": "Services",
+                "href": "/#services"
+              }
+            },
+            "banner": {
+              "text": "Explore movement, awareness, and self-care in a safe, accessible, trauma-sensitive yoga space"
+            },
+            "about": {
+              "heading": "Welcome",
+              "text": "I work with people who want to feel more at ease in their bodies and in daily life. I support individuals navigating challenges, pain, stress, burnout or difficult life experiences. People longing to feel more safe, present and connected to their bodies and their lives.\n\nThis initiative brings together over ten years of experience supporting others in social work and social care settings, alongside a deep respect for the body as an essential part of our healing.\n\nDuring this time, I have witnessed firsthand how the body is left out from the healing journey and how traditional yoga and self-care spaces can feel inaccessible or unsafe.\n\nThis is why this space was born. To provide a trauma-informed, body-based model where movement becomes a way to listen, reconnect, and support your own processes of healing and self-care, always at your pace, in a way that feels right for you."
+            },
+            "services": {
+              "heading": "Services",
+              "cards": [
+                {
+                  "title": "Trauma Centre Trauma Sensitive Yoga (TCTSY)",
+                  "description": "Yoga method designed for people with lived experience of complex trauma and PTSD. A supportive complement to your healing journey.\n\nGrounded in 20 years of extensive research in the field of trauma care developed in the renowned Center for Trauma and Embodiment (USA).\n\nWeekly, personalised 1:1 online sessions",
+                  "ctaButton": {
+                    "text": "See more",
+                    "href": "/#tctsy"
+                  }
+                },
+                {
+                  "title": "Gentle Yoga for Women",
+                  "description": "A dedicated self-care space for women looking to reconnect with their body and sensations. No prior yoga experience or flexibility is needed.\n\nExplore movement, mindfulness, and the possibility of connection and joy from the comfort and safety of your own home.\n\nWeekly 1-hour online group sessions",
+                  "ctaButton": {
+                    "text": "See more",
+                    "href": "/#gentle-yoga"
+                  }
+                }
+              ]
+            },
+            "tctsySection": {
+              "heading": "Trauma Centre Trauma Sensitive Yoga (TCTSY)",
+              "description": "Trauma Center Trauma-Sensitive Yoga (TCTSY) is a well researched and evidence-based yoga intervention designed specifically to help people living with the impacts of trauma, including complex trauma, developmental trauma, post-traumatic stress disorder or complex PTSD.\n\nA methodology of the Center for Trauma and Embodiment (CFTE) at JRI, it is the only empirically validated yoga-based practice of its kind.\n\nIn our work together, you'll be invited to explore different body shapes and movements as a way to notice sensations and develop a more felt sense of your body. Throughout the session, choices are offered—not directives—supporting you in practicing agency, deciding how or whether you want to move in this moment.\n\nThe emphasis is not on achieving certain poses but on noticing your internal experience and choosing what feels right for you. This process supports rebuilding a safe, trusting relationship with the body.",
+              "benefits": {
+                "heading": "Benefits Reported by Participants",
+                "text": "Research and participant experiences indicate that TCTSY can support trauma recovery and self-care in a variety of ways. People often describe:\n\n• Supports and helps reduce symptoms of PTSD, anxiety, and depression\n• Greater ability to listen to the body's signals and respond to its needs\n• More conscious decision-making in response to bodily and emotional sensations\n• Development of a sense of internal safety and autonomy\n• Greater presence, bodily comfort, and connection with oneself and with others\n\nWhile each person's experience is unique, many find that including the body in the healing process adds an important dimension to trauma-focused therapeutic work.\n\nTCTSY was created with trauma survivors in mind, yet its structure and emphasis on choice can benefit anyone seeking a gentle, body-based practice. It can be especially supportive for people who:\n\n• Prefer a one-on-one setting rather than a group\n• Feel unsure about traditional yoga environments\n• Want to slowly reconnect with their bodies in a safe, accessible way\n• Are already engaged in therapy and want a complementary, body-centered approach"
+              },
+              "ending": "",
+              "ctaButton": {
+                "text": "Contact me"
+              }
+            },
+            "testimonial": {
+              "text": "\"Gentle Yoga sessions with Nuria are, for me, a space where I can pause and connect with my body. Flowing with the breath through Nuria's guidance turns that time into something therapeutic for both mind and body. For me, it is a moving meditation. I finish the classes feeling very relaxed and with a calm mind.\"",
+              "author": "Rosalia"
+            },
+            "gentleYoga": {
+              "heading": "Gentle Yoga for Women",
+              "intro": "Gentle yoga sessions to gradually experience being in your body through accessible shapes, breath-work and movement.\n\nIn these sessions, breath and body awareness are offered in a safe, accessible, and trauma-informed way. This is a space that invites to reconnect, listen to your body's needs, and feel supported in a small group of women who may share similar experiences or concerns.\n\nTogether we explore movement and relaxation, mindfulness and the possibility of connection and joy.",
+              "format": "These are 1-hour guided sessions held via Google Meet. We usually begin and end with a short check-in to notice how we feel and how our bodies are doing.\n\nParticipation is always optional—feel free to pass, turn your camera on or off, and share only what feels comfortable.\n\n• Small groups of 4-10 women\n• No yoga experience required\n• No flexibility required\n• Join our WhatsApp community for comms and support",
+              "schedule": "**Weekly groups**:\n\n• Tuesdays, 7:00 pm (Spanish): Open for bookings\n• Thursdays, 7:00 pm (English): Join the waiting list (will launch once we reach the minimum number of participants)",
+              "benefits": "**Benefits shared by participants**:\n\n• A space for self-care\n• Reconnecting with the body and sensations\n• Practical tools for everyday life\n• Connecting with a small group of women",
+              "ctaButton": {
+                "text": "Contact me"
+              }
+            },
+            "faq": {
+              "heading": "Frequently Asked Questions",
+              "questions": [
+                {
+                  "question": "What services do you offer?",
+                  "answer": "I offer two main online services:\n\nTCTSY (Trauma Center Trauma Sensitive Yoga): Private 1:1 sessions specifically for individuals living with complex trauma or PTSD.\n\nGentle Yoga for Women: Small group sessions (2–10 women) focused on self-care, relaxation, and reconnecting with your body."
+                },
+                {
+                  "question": "How do I choose between TCTSY and Gentle Yoga?",
+                  "answer": "Choose TCTSY if you want a private, clinical, evidence-based approach to support trauma recovery. It is a 1:1 setting where the focus is entirely on your internal experience and agency.\n\nChoose Gentle Yoga if you are looking for a supportive community space to de-stress and practice self-care with other women. It includes a light social element with optional check-ins.\nIn Gentle yoga, there is a completely voluntary check-in where people may choose to share how they feel that day."
+                },
+                {
+                  "question": "Do I need previous yoga experience or flexibility?",
+                  "answer": "No. Both practices are accessible to everyone. The focus is not on flexibility or achieving \"perfect\" poses, but rather on noticing how your body feels and moving in a way that feels right for you."
+                },
+                {
+                  "question": "Will we talk about my trauma during the session?",
+                  "answer": "In TCTSY: No. There is no verbal processing of your traumatic experiences or history. We focus purely on movement and the present moment. It is recommended that you have an outside therapist or support system for talking through difficult emotions.\n\nTCTSY provides agreed-upon feedback spaces. During these moments, participants may share how their body felt during the practice, their preferences, and observations related to the physical experience in the session. These exchanges are not intended to explore, process, or integrate traumatic experiences.\n\nTCTSY sessions do not replace psychotherapy or other clinical treatments a participant may be receiving. It is a body-based approach with proven researched benefits that can complement other therapeutic spaces.\n\nIn Gentle Yoga, participants have the option to share how their body feels during voluntary check-ins. These sessions are not intended as a therapy group for processing trauma, but serve as a space for mutual support and community through yoga."
+                },
+                {
+                  "question": "How is this different from a regular yoga studio class?",
+                  "answer": "Unlike a typical studio class where an instructor tells you exactly what to do, these sessions prioritize choice. You are invited to move (or not move) based on what feels safe and comfortable for you. There are no physical adjustments, and you are in control of your own experience."
+                },
+                {
+                  "question": "Where do the sessions take place?",
+                  "answer": "All sessions are held online via Google Meet, so you can join from the comfort and safety of your own space."
+                },
+                {
+                  "question": "How do I join or book a session?",
+                  "answer": "To get started, simply click the \"Contact me\" button on the website to fill out a short form. I will get back to you to discuss the next steps."
+                },
+                {
+                  "question": "What equipment do I need?",
+                  "answer": "A chair and a yoga mat or a similar surface.\n\nYou may also find it helpful to have:\n- Comfortable clothing\n- Pillows or cushions\n- A blanket\n\nYou're encouraged to use anything that can supports your comfort, safety, and sense of choice.\n\nYou will be welcomed to participate seated on a chair, standing, or on the floor, depending on what feels most comfortable to you."
+                }
+              ]
+            },
+            "contact": {
+              "heading": "Nuria Arbesú",
+              "subheading": "Embodied practices for your wellbeing and self-care"
+            }
+          }
+        },
+        "about": {
+          "path": "/about",
+          "sections": {
+            "bio": {
+              "heading": "Welcome",
+              "text": "I am Nuria. This space is born from my personal journey and my professional vocation: supporting people through different stages of their lives.\n\nI trained as a Social Worker in Spain and, over the past decade, I have developed my professional career between Spain and the United Kingdom, where I have been living since 2018. I have worked in social projects, home care services, and social services, accompanying individuals and groups with very diverse life experiences, often shaped by complex life events, periods of change, crisis, or social exclusion.\n\nThis direct experience has allowed me to understand how these circumstances impact not only our personal, family, and social lives, but also our emotional, mental, and physical wellbeing.\n\nOver time, I have come to recognise a clear truth: our bodies keep the score and communicate with us. When the body's signals are ignored or pushed aside, distress can become chronic and begin to undermine our wellbeing across different areas of life. Despite this, in many support or therapeutic settings, body-based work is still not given the attention it deserves or is not integrated at all.\n\nThis realisation led me to want to support people in a more holistic way, combining rigorous interdisciplinary approaches that honour the whole person and their individual needs, placing the body and its wisdom at the centre.\n\nAt the same time, I became aware that many spaces and practices can feel unsafe, intimidating, or exclusionary. For this reason, I trained in Hatha Yoga (200h), continued developing my own personal practice, and later qualified as a Trauma-Sensitive Yoga facilitator (TCTSY 300h) through the Center for Trauma & Embodiment.\n\nMy intention is to offer an accessible, therapeutic yoga space—one we share together—where we can intentionally co-create safety and support you in reconnecting with your body.\n\nMy way of working is warm, genuine, sensitive, and honest, grounded in empathy and unconditional support. What matters most to me is that you know your experience is unique.\n\nWherever you are on your journey, I see you, I honour you, and I celebrate you. All of you is welcome here.\n\nThank you for being here. If my work resonates with you, or if you feel this approach could support someone you know or work with, it would be an honour to connect."
+            },
+            "contact": {
+              "heading": "Nuria Arbesú",
+              "subheading": "Embodied practices for your wellbeing and self-care"
+            }
+          }
+        },
+        "tctsy": {
+          "path": "/tctsy",
+          "sections": {
+            "whatIs": {
+              "heading": "What is Trauma Center Trauma Sensitive Yoga (TCTSY)?",
+              "text": "TCTSY (Trauma Center Trauma-Sensitive Yoga) was originally developed at the Trauma Center at JRI in Brookline, Massachusetts (USA) by David Emerson, in clinical collaboration with the JRI clinical team, including Dr. Bessel van der Kolk, psychologists, psychiatrists, yoga teachers, and participants of the program itself. TCTSY is grounded in trauma theories, attachment theory, neuroscience, and the philosophy and practice of hatha yoga. While therapeutic approaches have traditionally focused on working with the mind, current specialized literature increasingly recognizes the importance of including the body as a fundamental part of recovery processes (Ogden, Van der Kolk, Levine, Rothschild, Emerson, Haines). Currently, TCTSY continues to be researched and developed, and it is the main program of the Center for Trauma and Embodiment, led by David Emerson and Jenn Turner. The center trains yoga instructors and clinical professionals on how to offer yoga to trauma survivors. The Center for Trauma and Embodiment leads clinical research to expand the existing evidence base for current trauma-informed care models. They collaborate with students, researchers, universities, and community organizations around the world to better understand and develop culturally sensitive resources for people who have experienced complex trauma and PTSD."
+            },
+            "research": {
+              "heading": "Research & Scientific Evidence",
+              "text": "TCTSY is the first yoga practice with evidence specifically developed for the treatment of trauma, indicating that it is an effective complementary treatment for trauma symptoms. In 2017, TCTSY became the first yoga program to be registered as an evidence-based program and practice for the treatment of psychological trauma (National Registry of Evidence-Based Programs and Practices - NREPP). In 2018, the U.S. government formally recognized it as a complementary therapy for Post-Traumatic Stress Disorder (PTSD). TCTSY is supported by robust empirical evidence: over 40 studies, including at least 10 original peer-reviewed research articles, along with numerous independent analyses.",
+              "link": "https://www.traumasensitiveyoga.com/research"
+            },
+            "different": {
+              "heading": "How TCTSY is different from regular Yoga classes?",
+              "sections": [
+                {
+                  "title": "A focus on creating a safe and accessible space",
+                  "text": "In a TCTSY space, you are free to position yourself as you wish, come and go, move or stay still as the facilitator guides the practice. The facilitator remains in the same place most of the time, offering a shared and authentic experience. We explore body movements and yoga shapes based on accessible hatha yoga. You can practice seated, standing, or on the floor. Classes and individual sessions are accessible to all people, regardless of physical ability. No music or Sanskrit vocabulary is used."
+                },
+                {
+                  "title": "Practicing choice-making",
+                  "text": "We understand that people who have experienced trauma may have had their ability to choose taken away, especially regarding their own bodies and decisions. Therefore, everything in this practice is always an invitation. Participants can explore, together with the facilitator, physical and sensory movements that support interoceptive functioning (noticing what is happening in your body and choosing how to participate from there). You are invited to make choices based on what you feel in the present moment and from the options offered. We use invitational language at all times, such as: \"You might choose to move your shoulders if you'd like.\" You are free to rest, pause, or move at your own pace. Without judgment or pressure, these classes offer a space of freedom and choice."
+                },
+                {
+                  "title": "Attention directed intentionally to the present moment and bodily experience",
+                  "text": "You are invited to connect with your body and its sensations without judgment. For some people, the body may not be an easy place to inhabit. You are invited to start from where you are, and slowly offer attention to yourself and your body. The body—your body—is a wonderful gateway to explore and recognize all kinds of sensations at your own pace. Learning to feel and listen to your body again can help improve your self-awareness and response to sensations or emotions that may arise during or after the session. Opportunities are offered to notice and direct attention to bodily sensations gradually. There is space for curiosity and present-centered awareness."
+                },
+                {
+                  "title": "No physical adjustments or corrections",
+                  "text": "You are the expert of your body. No corrections are offered on how to do a shape or movement unless specifically requested and agreed upon beforehand. There is no \"perfect\" shape—only shapes to explore. Supportive props such as blankets and cushions may be offered to aid interoception."
+                },
+                {
+                  "title": "The facilitator also practices in their own body, alongside you",
+                  "text": "In this practice, the facilitator participates actively in the session with you. We share the experience of authenticity and the therapeutic value of a safe relationship."
+                },
+                {
+                  "title": "Repetition and rhythm",
+                  "text": "You'll be given time to try out different ways of moving and breathing, discovering the pace and rhythm that suits you. Many shapes will be repeated week to week, and with your feedback during or after the session, we'll explore any changes or new movements you'd like to try."
+                },
+                {
+                  "title": "Focus on process",
+                  "text": "In TCTSY sessions, there is no expected outcome. It is not about achieving a specific pose or breathing a certain way. This practice is guided by the intention to offer a space where you can make choices moment to moment, based on how you feel. One of the possibilities that may emerge through regular practice is the development of the ability to notice what's happening inside your body and make sense of it. As someone begins to recognize bodily sensations and make choices from there, it may become more accessible to explore their story in other therapeutic processes. The goal is not \"nervous system regulation,\" because we understand that disconnection, overwhelm, or even the sensation of feeling nothing can arise—and that's part of the process too. This is why it's important that the practice be guided by a certified facilitator who can offer safe options and hold the space with sensitivity. In some cases, it may be beneficial to have the support of a reference therapist who can assist with any emotional or verbal processes that arise during or after the session."
+                }
+              ]
+            },
+            "contact": {
+              "heading": "Nuria Arbesú",
+              "subheading": "Yoga Sensible al Trauma"
+            }
+          }
+        }
+      }
+    },
+    "es": {
+      "navigation": {
+        "logo": "Nuria Arbesú",
+        "links": [
+          {
+            "label": "Sobre mí",
+            "href": "/about"
+          },
+          {
+            "label": "Servicios",
+            "href": "/#services"
+          }
+        ],
+        "ctaButton": {
+          "text": "Contáctame",
+          "href": "https://tally.so/r/waoGxE",
+          "openInNewTab": true
+        }
+      },
+      "pages": {
+        "home": {
+          "path": "/",
+          "sections": {
+            "hero": {
+              "headline": "Prácticas corporales para tu bienestar",
+              "ctaButton": {
+                "text": "Servicios",
+                "href": "/#services"
+              }
+            },
+            "banner": {
+              "text": "Explora el movimiento, la conexión con tu cuerpo y el autocuidado en un espacio de yoga seguro, accesible y sensible al trauma"
+            },
+            "about": {
+              "heading": "Bienvenid@!",
+              "text": "Trabajo con personas que buscan sentirse más cómodas en su propio cuerpo y en su día a día. Acompaño a quienes están atravesando momentos o experiencias difíciles, dolor, estrés. Personas que desean sentirse más seguras, presentes y conectadas con su cuerpo y con su vida.\n\nEste proyecto es el fruto de más de diez años de experiencia ayudando a los demás desde el trabajo social y el acompañamiento de personas, unido a un profundo respeto por el cuerpo como pieza clave de nuestra sanación.\n\nDurante este tiempo, he visto cómo a menudo el cuerpo se queda fuera de los espacios terapéuticos y cómo los espacios tradicionales de yoga y autocuidado pueden resultar inaccesibles o inseguros para mucha gente.\n\nPor eso nace este espacio. Para ofrecerte un modelo basado en el cuerpo y sensible al trauma, donde el movimiento se convierta en una forma de escucharte, reconectar y apoyar tu propio proceso de sanación y cuidado personal. Siempre a tu ritmo, de la manera que tú necesites."
+            },
+            "services": {
+              "heading": "Servicios",
+              "cards": [
+                {
+                  "title": "Yoga Sensible al Trauma (TCTSY)",
+                  "description": "Método de yoga diseñado para personas con experiencia de trauma complejo y TEPT. Un complemento de apoyo a tu proceso de sanación.\n\nBasado en 20 años de investigación en el campo del trauma desarrollado en el reconocido Center for Trauma and Embodiment (EE.UU.).\n\nSesiones individuales online personalizadas",
+                  "ctaButton": {
+                    "text": "Ver más",
+                    "href": "/#tctsy"
+                  }
+                },
+                {
+                  "title": "Gentle Yoga para Mujeres",
+                  "description": "Un espacio dedicado al autocuidado para mujeres que buscan reconectar con su cuerpo y sus sensaciones. No se necesita experiencia previa en yoga ni flexibilidad.\n\nExplora el movimiento, la atención plena y conexión con tu cuerpo desde la comodidad y seguridad de tu casa.\n\nSesiones grupales online de 1 hora semanales",
+                  "ctaButton": {
+                    "text": "Ver más",
+                    "href": "/#gentle-yoga"
+                  }
+                }
+              ]
+            },
+            "tctsySection": {
+              "heading": "Yoga Sensible al Trauma (TCTSY)",
+              "description": "Trauma Center Trauma-Sensitive Yoga (TCTSY) es una intervención de yoga ampliamente investigada y basada en evidencia, diseñada específicamente para ayudar a personas que conviven con los efectos del trauma, incluyendo el trauma complejo, el trauma del desarrollo y el trastorno de estrés postraumático (TEPT).\n\nDesarrollado por el Centro de Trauma y Encarnación (CFTE) de JRI, es la única práctica de yoga terapéutico de este tipo validada empíricamente.\n\nDurante nuestras sesiones, te invitaré a explorar diferentes formas corporales y movimientos como una vía para prestar atención a tu cuerpo y a lo que pasa dentro de ti, notar sensaciones y desarrollar una mayor conexión positiva con tu cuerpo. A lo largo de la sesión, se ofrecen opciones—no indicaciones—para apoyar tu autonomía, permitiéndote decidir en relación a lo que estés sintiendo en tu propio cuerpo.\n\nEl énfasis no está en lograr una forma física específica, sino en notar tu experiencia interna y elegir lo que pueda ser adecuado para ti en cada momento.",
+              "benefits": {
+                "heading": "Beneficios compartidos por participantes",
+                "text": "La investigación y las experiencias de participantes indican que TCTSY puede apoyar la recuperación del trauma y el autocuidado de diversas maneras. Las personas a menudo describen:\n\n• Notan que apoya y ayuda a reducir los síntomas de TEPT, ansiedad y depresión\n• Mayor capacidad para escuchar las señales del cuerpo y responder a sus necesidades\n• Toma de decisiones más conscientes ante sensaciones corporales y emocionales\n• Desarrollo de un sentido de seguridad interna y autonomía\n• Mayor presencia, comodidad corporal y conexión consigo misma y con otras personas\n\nTCTSY fue creado pensando en supervivientes de trauma; sin embargo, su estructura y énfasis en la capacidad de elección pueden beneficiar a cualquier persona que busque una práctica corporal sensible. Puede ser especialmente útil para personas que:\n\n• Prefieren un entorno individual (1:1) en lugar de un grupo\n• No se sienten cómodas en los entornos de yoga tradicionales\n• Desean reconectar con su cuerpo de una manera segura y accesible\n• Ya están en terapia y buscan un enfoque complementario centrado en el cuerpo"
+              },
+              "ending": "Aunque la experiencia de cada persona es única, muchas descubren que incluir el cuerpo en el proceso de sanación añade una dimensión esencial al trabajo terapéutico enfocado al trauma.",
+              "ctaButton": {
+                "text": "Contáctame"
+              }
+            },
+            "testimonial": {
+              "text": "\"Las sesiones de Gentle Yoga con Nuria son, para mí, un espacio donde puedo parar y conectar con mi cuerpo. Fluir a través de la respiración con las invitaciones de Nuria convierte ese momento en algo terapéutico para la mente y el cuerpo. Para mí, es una meditación en movimiento. Acabo las clases muy relajada y con la mente en calma.\"",
+              "author": "Rosalía"
+            },
+            "gentleYoga": {
+              "heading": "Gentle Yoga para Mujeres",
+              "intro": "Práctica guiada de yoga restaurativo para reconectar gradualmente con tu cuerpo a través de movimientos suaves, accesibles y conscientes, acompañados de trabajo de respiración, meditación y relajación. El objetivo de estas sesiones es ofrecerte un espacio de pausa, escucha y reconexión, favoreciendo la atención al presente, el descanso, la reducción del estrés y la conexión con tu bienestar y tu paz interior.\n\nEste es un espacio seguro y respetuoso, que invita a reconectar con tu cuerpo y escuchar tus necesidades, mientras te sientes apoyada en un grupo pequeño de mujeres, donde es posible compartir experiencias y ofrecer acompañamiento mutuo. Juntas exploramos movimiento, atención plena y la posibilidad de conexión y gozo.\n\n La parte física es especialmente amable y accesible, de manera que cada persona pueda participar de las formas corporales y movimientos. Además, se incorporan exploraciones de la respiración y propuestas de reflexión que podrás llevar contigo más allá de cada encuentro.Además, se incorporan exploraciones de la respiración y propuestas de reflexión que podrás llevar contigo más allá de cada encuentro.",
+              "format": "Estas son sesiones guiadas de 1 hora realizadas a través de Google Meet. Normalmente comenzamos y terminamos con un breve espacio de introspección, en el que se observa cómo se siente tu cuerpo y tu estado general. La participación en el grupo es totalmente opcional y voluntaria: puedes pasar palabra, encender o apagar la cámara y compartir solo lo que te resulte cómodo.\n\n• Grupos pequeños de 4-10 mujeres\n• No se requiere experiencia previa en yoga\n• No se requiere flexibilidad\n• Acceso a nuestra comunidad de WhatsApp",
+              "schedule": "**Grupos semanales:**\n\n• Martes, 20:00h (español): Inscripciones abiertas\n• Jueves, 20:00h (inglés): Únete a la lista de espera (empezará en cuanto se alcance el número mínimo de participantes)",
+              "benefits": "**Beneficios compartidos por participantes:**\n\n• Un espacio de reconexión y autocuidado\n• Sentirse más presente, relajada y con menos tensión\n• Aprender prácticas sencillas que ayudan en el día a día\n• Sentirse arropada por otras mujeres",
+              "ctaButton": {
+                "text": "Contáctame"
+              }
+            },
+            "faq": {
+              "heading": "Preguntas Frecuentes",
+              "questions": [
+                {
+                  "question": "¿Qué prácticas ofreces?",
+                  "answer": "Ofrezco dos servicios principales online:\n\nTCTSY (Yoga Sensible al Trauma): Sesiones privadas 1:1 específicamente para personas que conviven con trauma complejo o TEPT.\n\nGentle Yoga para Mujeres: Sesiones en grupos pequeños (4-10 mujeres) enfocadas en autocuidado, relajación y reconexión con tu cuerpo."
+                },
+                {
+                  "question": "¿Cómo elijo entre TCTSY y Gentle Yoga?",
+                  "answer": "Elige TCTSY si prefieres un enfoque privado, terapéutico y basado en evidencia para apoyar la recuperación del trauma. Es un entorno 1:1 donde el foco está completamente en tu experiencia interna y tu autonomía.\n\nElige Gentle Yoga si buscas un espacio comunitario de apoyo para liberar el estrés y practicar el autocuidado con otras mujeres. Incluye un elemento social ligero con check-ins opcionales.\n\nEn Gentle Yoga hay un check-in completamente voluntario donde las personas pueden elegir compartir cómo se sienten ese día."
+                },
+                {
+                  "question": "¿Necesito experiencia previa en yoga o flexibilidad?",
+                  "answer": "No. Ambas prácticas son accesibles para todas las personas. El enfoque no está en la flexibilidad ni en lograr posturas \"perfectas\", sino en notar cómo se siente tu cuerpo y moverte de la manera que sea más adecuada para ti."
+                },
+                {
+                  "question": "¿Hablaremos sobre mi trauma durante la sesión?",
+                  "answer": "En TCTSY: No. No hay procesamiento verbal de tus experiencias traumáticas o historia. Nos enfocamos únicamente en el movimiento y el momento presente. Se recomienda que tengas un/a terapeuta externo/a o sistema de apoyo para hablar sobre emociones difíciles.\n\nTCTSY proporciona espacios de feedback acordados. Durante estos momentos, las participantes pueden compartir cómo se sintió su cuerpo durante la práctica. Estos intercambios no están destinados a explorar o procesar experiencias traumáticas.\n\nLas sesiones de TCTSY no reemplazan la psicoterapia u otros tratamientos clínicos. Es un enfoque corporal con beneficios investigados que puede complementar otros espacios terapéuticos.\n\nEn Gentle Yoga: Las participantes tienen la opción de compartir cómo se siente su cuerpo durante los check-ins voluntarios. Estas sesiones no pretenden ser un grupo de terapia para procesar trauma, sino un espacio de apoyo mutuo y comunidad a través del yoga."
+                },
+                {
+                  "question": "¿En qué se diferencia esto de una clase de yoga regular?",
+                  "answer": "A diferencia de una clase típica de estudio donde un instructor te dice exactamente qué hacer, estas sesiones priorizan la elección. Estás invitada a moverte (o no moverte) según lo que te resulte seguro y cómodo. No hay ajustes físicos, y tú tienes el control de tu propia experiencia."
+                },
+                {
+                  "question": "¿Dónde tienen lugar las sesiones?",
+                  "answer": "Todas las sesiones se realizan online a través de Google Meet, para que puedas unirte desde la comodidad y seguridad de tu propio espacio."
+                },
+                {
+                  "question": "¿Cómo puedo unirme o reservar una sesión?",
+                  "answer": "Para empezar, simplemente haz clic en el botón \"Contáctame\" en la web para completar un breve formulario. Me pondré en contacto contigo para hablar sobre los próximos pasos."
+                },
+                {
+                  "question": "¿Qué equipo necesito?",
+                  "answer": "Una silla y una esterilla de yoga o superficie similar.\n\nTambién puede ser útil tener:\n• Ropa cómoda\n• Almohadas o cojines\n• Una manta\n\nEstás invitada a usar cualquier cosa que apoye tu comodidad, seguridad y sensación de elección.\n\nSerás bienvenida a participar sentada en una silla, de pie o en el suelo, dependiendo de lo que te resulte más cómodo."
+                }
+              ]
+            },
+            "contact": {
+              "heading": "Nuria Arbesú",
+              "subheading": "Prácticas corporales para tu bienestar y autocuidado"
+            }
+          }
+        },
+        "about": {
+          "path": "/about",
+          "sections": {
+            "bio": {
+              "heading": "Bienvenid@!",
+              "text": "Este espacio nace de mi trayectoria personal y de mi vocación profesional acompañando a personas en diferentes etapas de sus vidas.\n\nMe formé en Trabajo Social en España y, durante la última década, he desarrollado mi carrera profesional entre España y el Reino Unido, donde vivo desde 2018. He trabajado en proyectos sociales, servicios de atención domiciliaria y servicios sociales, acompañando a personas y grupos con realidades muy diversas, marcadas por experiencias vitales complejas, momentos de cambio, crisis o exclusión.\n\nToda esta experiencia directa me ha permitido comprender cómo estas situaciones impactan no solo en nuestro entorno personal, familiar y social, sino profundamente en nuestro bienestar emocional, mental y físico.\n\nCon el tiempo he ido confirmando una realidad clara: nuestros cuerpos llevan la cuenta y se expresan. Pero cuando las señales del cuerpo se dejan de lado, el malestar puede cronificarse y sabotear nuestro bienestar en distintas áreas de nuestra vida. Pese a esto, siento que en muchos espacios de acompañamiento el trabajo corporal no siempre recibe la atención que merece o ni siquiera se integra.\n\nEsto me llevó a querer acompañar de manera más integral, combinando enfoques interdisciplinarios rigurosos que respeten la totalidad y necesidades de cada persona, poniendo el cuerpo y su sabiduría en el centro.\n\nSin embargo, también descubrí que muchos espacios o prácticas pueden resultar inseguros, intimidantes o excluyentes. Por ello, decidí formarme en Hatha Yoga (200h), buscar y desarrollar mi propia práctica y, posteriormente, capacitarme como facilitadora de Yoga Sensible al Trauma (TCTSY 300h) por el Center for Trauma & Embodiment.\n\nMi objetivo es poder acompañar a las personas en un espacio de yoga terapéutico accesible, donde compartimos el espacio de práctica y la oportunidad de crear un espacio seguro y accesible juntos para acompañarte a reconectar con tu cuerpo.\n\nMi manera de acompañar es cercana, sincera, sensible, honesta, llena de empatía y apoyo incondicional. Para mí, lo esencial es que sepas que tu experiencia es única.\n\nEstés donde estés en tu camino, te veo, te celebro y te honro. Aquí, toda tú eres bienvenida."
+            },
+            "contact": {
+              "heading": "Nuria Arbesú",
+              "subheading": "Prácticas corporales para tu bienestar y autocuidado"
+            }
+          }
+        },
+        "tctsy": {
+          "path": "/tctsy",
+          "sections": {
+            "contact": {
+              "heading": "Nuria Arbesú",
+              "subheading": "Yoga Sensible al Trauma"
+            }
+          }
+        }
+      }
+    }
+  },
+  "images": {
+    "hero": {
+      "url": "https://framerusercontent.com/images/2cVR0j7ngD3EI14hINOQupc.jpeg",
+      "alt": "Hero image - peaceful yoga practice space"
+    },
+    "aboutPhoto": {
+      "url": "https://framerusercontent.com/images/xkHNeFO9eNGlHjxX1SbBmUd4.jpg",
+      "alt": "Nuria profile photo"
+    },
+    "tctsyCard": {
+      "url": "https://framerusercontent.com/images/cUlniPOuRccJfAi6ZX46eRo0gv4.jpg",
+      "alt": "TCTSY service"
+    },
+    "gentleYogaCard": {
+      "url": "https://framerusercontent.com/images/IEo8n22hXLtB0sWvR502v5Sui8M.jpg",
+      "alt": "Gentle Yoga service"
+    },
+    "nuriaAbout": {
+      "url": "https://framerusercontent.com/images/ghMEN93iaDwfjBYDfap8YTYKYfc.jpeg",
+      "alt": "Nuria Arbesú"
+    },
+    "certifications": [
+      {
+        "url": "https://framerusercontent.com/images/bPb6lrqRAMlllBLaccQ3i5e1K6I.png",
+        "alt": "Certification 1"
+      },
+      {
+        "url": "https://framerusercontent.com/images/ozFLZOnQdXGlgmWydo4aReMhc.jpg",
+        "alt": "Certification 2"
+      },
+      {
+        "url": "https://framerusercontent.com/images/zi2k7YLvsGvMUakpjY91sdwMvMs.png",
+        "alt": "Certification 3"
+      }
+    ],
+    "tctsyPractice": {
+      "url": "https://framerusercontent.com/images/Ey2u3iEGPaYlQriz7NO4z2HN9Vg.jpg",
+      "alt": "Choice-based practice"
+    }
+  },
+  "contactForm": {
+    "url": "https://tally.so/r/waoGxE",
+    "openInNewTab": true
+  }
+}

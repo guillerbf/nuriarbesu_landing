@@ -1,0 +1,17 @@
+{
+  "permissions": {
+    "allow": [
+      "WebFetch(domain:nuriarbesu.framer.website)",
+      "WebSearch",
+      "WebFetch(domain:www.framer.com)",
+      "Bash(claude mcp remove:*)",
+      "Bash(claude mcp add:*)",
+      "Bash(claude mcp list:*)",
+      "mcp__framer-mcp__getProjectXml",
+      "mcp__framer-mcp__getNodeXml",
+      "mcp__framer-mcp__getProjectWebsiteUrl",
+      "Bash(mkdir:*)",
+      "Bash(npm create:*)"
+    ]
+  }
+}
