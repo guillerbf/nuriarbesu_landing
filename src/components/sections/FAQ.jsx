@@ -2,21 +2,30 @@ import { useState } from 'react'
 import { useTranslation } from 'react-i18next'
 import RichText from '../ui/RichText'
 
-function FAQItem({ question, answer, isOpen, onClick }) {
+function FAQItem({ question, answer, items, answerEnd, isOpen, onClick }) {
   return (
     <div className="border-b border-black/10 mb-20">
       <button
         onClick={onClick}
-        className="w-full flex justify-between items-center text-left hover:opacity-70 transition-opacity mb-2
-        0"
+        className="w-full flex justify-between items-center text-left hover:opacity-70 transition-opacity mb-20"
       >
-        <text className="text-lato-regular text-lg flex-1">{question}</text>
+        <span className="text-lato-regular text-lg flex-1">{question}</span>
         <span className="text-2xl ml-20 flex-shrink-0">{isOpen ? '−' : '+'}</span>
       </button>
 
       {isOpen && (
         <div className="mt-12 pb-12">
-          <RichText text={answer} className="text-lato-regular text-base" />
+          <RichText text={answer} className="text-lato-regular" />
+          {items && items.length > 0 && (
+            <ul className="list-disc pl-24 my-16 space-y-8">
+              {items.map((item, index) => (
+                <li key={index} className="text-lato-regular">{item}</li>
+              ))}
+            </ul>
+          )}
+          {answerEnd && (
+            <RichText text={answerEnd} className="text-lato-regular" />
+          )}
         </div>
       )}
     </div>
@@ -45,6 +54,8 @@ function FAQ() {
               key={index}
               question={item.question}
               answer={item.answer}
+              items={item.items}
+              answerEnd={item.answerEnd}
               isOpen={openIndex === index}
               onClick={() => handleToggle(index)}
             />

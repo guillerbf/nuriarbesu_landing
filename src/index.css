@@ -6,53 +6,61 @@
 @layer base {
   html {
     scroll-behavior: smooth;
+    font-size: 20px; /* Base font size - 1rem = 20px */
   }
 
   body {
-    @apply font-lato text-base antialiased;
+    @apply font-lato antialiased;
+    font-size: 1rem;
+    line-height: 1.6;
     margin: 0;
     padding: 0;
   }
 
-  /* Increase base font size on desktop for better readability */
-  @media (min-width: 1200px) {
-    body {
-      font-size: 18px;
-    }
-  }
-
   h1 {
-    @apply font-inter font-bold text-5xl;
-    line-height: 1.1em;
+    @apply font-lato font-bold;
+    font-size: 2.5rem;
+    line-height: 1.1;
     letter-spacing: -0.04em;
   }
 
   h2 {
-    @apply font-inter font-bold text-4xl;
-    line-height: 1.4em;
-    letter-spacing: -0.04em;
+    @apply font-lato font-bold;
+    font-size: 2rem;
+    line-height: 1.3;
+    letter-spacing: -0.02em;
     margin-bottom: 40px;
   }
 
   h3 {
-    @apply font-inter font-bold text-3xl;
-    line-height: 1.4em;
-    letter-spacing: -0.04em;
-    margin-bottom: 40px;
+    @apply font-lato font-bold;
+    font-size: 1.5rem;
+    line-height: 1.3;
+    letter-spacing: -0.02em;
+    margin-bottom: 24px;
   }
 
   h5 {
-    @apply font-inter font-bold text-lg;
-    line-height: 1.4em;
-    letter-spacing: -0.04em;
-    margin-bottom: 40px;
+    @apply font-lato font-bold;
+    font-size: 1.125rem;
+    line-height: 1.4;
+    letter-spacing: -0.02em;
+    margin-bottom: 16px;
+  }
+
+  p, li {
+    @apply font-lato;
+    font-size: 1rem;
+    line-height: 1.7;
+    letter-spacing: -0.01em;
   }
 
   p {
-    @apply font-inter text-base;
-    line-height: 1.6em;
-    letter-spacing: -0.02em;
     margin-bottom: 20px;
+  }
+
+  li {
+    margin-bottom: 8px;
   }
 }
 
@@ -84,13 +92,17 @@
 @layer utilities {
   .text-lato-regular {
     @apply font-lato font-normal;
+    font-size: 1rem;
+    line-height: 1.7;
   }
 
   .text-lato-bold {
     @apply font-lato font-bold;
+    line-height: 1.7;
   }
 
   .text-lato-italic {
     @apply font-lato italic;
+    line-height: 1.7;
   }
 }

@@ -24,7 +24,7 @@ function Services() {
   return (
     <section id="services" className="section-container bg-beige py-80">
       <div className="content-wrapper">
-        <h2 className="text-lato-bold text-[32px] text-center mb-40">
+        <h2 className="text-lato-bold text-center mb-40">
           {t('pages.home.sections.services.heading')}
         </h2>
 

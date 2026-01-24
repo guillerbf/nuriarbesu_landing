@@ -63,7 +63,7 @@ export const typography = {
     body: {
       fontFamily: 'Inter',
       fontWeight: 400, // Regular
-      fontSize: '16px',
+      fontSize: '20px',
       lineHeight: '1.6em',
       letterSpacing: '-0.02em',
       marginBottom: '20px', // paragraphSpacing
@@ -72,20 +72,20 @@ export const typography = {
     latoRegular: {
       fontFamily: 'Lato',
       fontWeight: 400,
-      fontSize: '16px',
+      fontSize: '20px',
       lineHeight: '1.6em',
     },
     latoBold: {
       fontFamily: 'Lato',
       fontWeight: 700,
-      fontSize: '16px',
+      fontSize: '20px',
       lineHeight: '1.6em',
     },
     latoItalic: {
       fontFamily: 'Lato',
       fontWeight: 400,
       fontStyle: 'italic',
-      fontSize: '16px',
+      fontSize: '20px',
       lineHeight: '1.6em',
     },
   },
@@ -101,12 +101,12 @@ export const typography = {
   fontSizes: {
     xs: '12px',
     sm: '14px',
-    base: '16px',
-    lg: '18px',
-    xl: '20px',
-    '2xl': '24px',
-    '3xl': '26px',
-    '4xl': '30px',
+    base: '20px',
+    lg: '22px',
+    xl: '24px',
+    '2xl': '26px',
+    '3xl': '32px',
+    '4xl': '36px',
     '5xl': '40px',
   },
 

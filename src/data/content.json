@@ -69,9 +69,26 @@
               "description": "Trauma Center Trauma-Sensitive Yoga (TCTSY) is a well researched and evidence-based yoga intervention designed specifically to help people living with the impacts of trauma, including complex trauma, developmental trauma, post-traumatic stress disorder or complex PTSD.\n\nA methodology of the Center for Trauma and Embodiment (CFTE) at JRI, it is the only empirically validated yoga-based practice of its kind.\n\nIn our work together, you'll be invited to explore different body shapes and movements as a way to notice sensations and develop a more felt sense of your body. Throughout the session, choices are offered—not directives—supporting you in practicing agency, deciding how or whether you want to move in this moment.\n\nThe emphasis is not on achieving certain poses but on noticing your internal experience and choosing what feels right for you. This process supports rebuilding a safe, trusting relationship with the body.",
               "benefits": {
                 "heading": "Benefits Reported by Participants",
-                "text": "Research and participant experiences indicate that TCTSY can support trauma recovery and self-care in a variety of ways. People often describe:\n\n• Supports and helps reduce symptoms of PTSD, anxiety, and depression\n• Greater ability to listen to the body's signals and respond to its needs\n• More conscious decision-making in response to bodily and emotional sensations\n• Development of a sense of internal safety and autonomy\n• Greater presence, bodily comfort, and connection with oneself and with others\n\nWhile each person's experience is unique, many find that including the body in the healing process adds an important dimension to trauma-focused therapeutic work.\n\nTCTSY was created with trauma survivors in mind, yet its structure and emphasis on choice can benefit anyone seeking a gentle, body-based practice. It can be especially supportive for people who:\n\n• Prefer a one-on-one setting rather than a group\n• Feel unsure about traditional yoga environments\n• Want to slowly reconnect with their bodies in a safe, accessible way\n• Are already engaged in therapy and want a complementary, body-centered approach"
+                "intro": "Research and participant experiences indicate that TCTSY can support trauma recovery and self-care in a variety of ways. People often describe:",
+                "items": [
+                  "Supports and helps reduce symptoms of PTSD, anxiety, and depression",
+                  "Greater ability to listen to the body's signals and respond to its needs",
+                  "More conscious decision-making in response to bodily and emotional sensations",
+                  "Development of a sense of internal safety and autonomy",
+                  "Greater presence, bodily comfort, and connection with oneself and with others"
+                ],
+                "outro": "While each person's experience is unique, many find that including the body in the healing process adds an important dimension to trauma-focused therapeutic work."
               },
-              "ending": "",
+              "target": {
+                "heading": "TCTSY can be especially supportive for people who:",
+                "items": [
+                  "Prefer a one-on-one setting rather than a group",
+                  "Feel unsure about traditional yoga environments",
+                  "Want to slowly reconnect with their bodies in a safe, accessible way",
+                  "Are already engaged in therapy and want a complementary, body-centered approach"
+                ]
+              },
+              "ending": "TCTSY was created with trauma survivors in mind, yet its structure and emphasis on choice can benefit anyone seeking a gentle, body-based practice.",
               "ctaButton": {
                 "text": "Contact me"
               }
@@ -83,9 +100,31 @@
             "gentleYoga": {
               "heading": "Gentle Yoga for Women",
               "intro": "Gentle yoga sessions to gradually experience being in your body through accessible shapes, breath-work and movement.\n\nIn these sessions, breath and body awareness are offered in a safe, accessible, and trauma-informed way. This is a space that invites to reconnect, listen to your body's needs, and feel supported in a small group of women who may share similar experiences or concerns.\n\nTogether we explore movement and relaxation, mindfulness and the possibility of connection and joy.",
-              "format": "These are 1-hour guided sessions held via Google Meet. We usually begin and end with a short check-in to notice how we feel and how our bodies are doing.\n\nParticipation is always optional—feel free to pass, turn your camera on or off, and share only what feels comfortable.\n\n• Small groups of 4-10 women\n• No yoga experience required\n• No flexibility required\n• Join our WhatsApp community for comms and support",
-              "schedule": "**Weekly groups**:\n\n• Tuesdays, 7:00 pm (Spanish): Open for bookings\n• Thursdays, 7:00 pm (English): Join the waiting list (will launch once we reach the minimum number of participants)",
-              "benefits": "**Benefits shared by participants**:\n\n• A space for self-care\n• Reconnecting with the body and sensations\n• Practical tools for everyday life\n• Connecting with a small group of women",
+              "format": {
+                "text": "These are 1-hour guided sessions held via Google Meet. We usually begin and end with a short check-in to notice how we feel and how our bodies are doing.\n\nParticipation is always optional—feel free to pass, turn your camera on or off, and share only what feels comfortable.",
+                "items": [
+                  "Small groups of 4-10 women",
+                  "No yoga experience required",
+                  "No flexibility required",
+                  "Join our WhatsApp community for comms and support"
+                ]
+              },
+              "schedule": {
+                "heading": "Weekly groups:",
+                "items": [
+                  "Tuesdays, 7:00 pm (Spanish): Open for bookings",
+                  "Thursdays, 7:00 pm (English): Join the waiting list (will launch once we reach the minimum number of participants)"
+                ]
+              },
+              "benefits": {
+                "heading": "Benefits shared by participants:",
+                "items": [
+                  "A space for self-care",
+                  "Reconnecting with the body and sensations",
+                  "Practical tools for everyday life",
+                  "Connecting with a small group of women"
+                ]
+              },
               "ctaButton": {
                 "text": "Contact me"
               }
@@ -123,7 +162,13 @@
                 },
                 {
                   "question": "What equipment do I need?",
-                  "answer": "A chair and a yoga mat or a similar surface.\n\nYou may also find it helpful to have:\n- Comfortable clothing\n- Pillows or cushions\n- A blanket\n\nYou're encouraged to use anything that can supports your comfort, safety, and sense of choice.\n\nYou will be welcomed to participate seated on a chair, standing, or on the floor, depending on what feels most comfortable to you."
+                  "answer": "A chair and a yoga mat or a similar surface.\n\nYou may also find it helpful to have:",
+                  "items": [
+                    "Comfortable clothing",
+                    "Pillows or cushions",
+                    "A blanket"
+                  ],
+                  "answerEnd": "You're encouraged to use anything that supports your comfort, safety, and sense of choice.\n\nYou will be welcomed to participate seated on a chair, standing, or on the floor, depending on what feels most comfortable to you."
                 }
               ]
             },
@@ -259,14 +304,28 @@
             },
             "tctsySection": {
               "heading": "Yoga Sensible al Trauma (TCTSY)",
-              "description": "Trauma Center Trauma-Sensitive Yoga (TCTSY) es una intervención de yoga ampliamente investigada y basada en evidencia, diseñada específicamente para ayudar a personas que sufren las consecuencias del trauma relacional, incluyendo el trauma complejo, el trauma del desarrollo y/o estrés postraumático. Desarrollado por el [Center for Trauma and Embodiment](https://www.healwithcfte.org/about#shttps://www.healwithcfte.org/about#section-1698244960002ection-1742847768462)[ ](https://www.healwithcfte.org/about#section-1742847768462)en EE.UU, es el único modelo de yoga terapéutico de este tipo validado empíricamente para tratar las consecuencias del trauma.\n\n Durante nuestras sesiones, te invitaré a explorar diferentes formas corporales y movimientos como una vía para prestar atención a tu cuerpo y a lo que pasa dentro de ti, notar sensaciones y favorecer el desarrollo de una relación amable con tu cuerpo. A lo largo de la sesión, se ofrecen opciones —no indicaciones— para apoyar tu autonomía, permitiéndote decidir en relación a lo que estés sintiendo en tu propio cuerpo. El énfasis no está en lograr una forma física específica, sino en notar tu experiencia interna y elegir lo que pueda ser adecuado para ti en cada momento.",
+              "description": "Trauma Center Trauma-Sensitive Yoga (TCTSY) es una intervención de yoga ampliamente investigada y basada en evidencia, diseñada específicamente para ayudar a personas que sufren las consecuencias del trauma relacional, incluyendo el trauma complejo, el trauma del desarrollo y/o estrés postraumático. Desarrollado por el [Center for Trauma and Embodiment](https://www.healwithcfte.org/about#section-1698244960002) en EE.UU, es el único modelo de yoga terapéutico de este tipo validado empíricamente para tratar las consecuencias del trauma.\n\n Durante nuestras sesiones, te invitaré a explorar diferentes formas corporales y movimientos como una vía para prestar atención a tu cuerpo y a lo que pasa dentro de ti, notar sensaciones y favorecer el desarrollo de una relación amable con tu cuerpo. A lo largo de la sesión, se ofrecen opciones —no indicaciones— para apoyar tu autonomía, permitiéndote decidir en relación a lo que estés sintiendo en tu propio cuerpo. El énfasis no está en lograr una forma física específica, sino en notar tu experiencia interna y elegir lo que pueda ser adecuado para ti en cada momento.",
               "benefits": {
                 "heading": "Beneficios compartidos por participantes",
-                "text": "La investigación, junto con las experiencias de quienes participan, sugiere que la práctica de TCTSY puede contribuir a aliviar el malestar y a promover el bienestar físico y emocional de diversas maneras. Además, los estudios indican que esta práctica podría ayudar a restaurar el funcionamiento de ciertas áreas del cerebro afectadas por el trauma.\n\n Quienes participan suelen destacar:\n• Reducción de síntomas y mayor capacidad para manejarlos. Algunas personas incluso dejaron de cumplir los criterios para el diagnóstico de estrés postraumático tras la intervención con TCTSY.\n• Escucha más clara de las señales y necesidades del cuerpo.\n• Decisiones más conscientes frente a lo que sienten física y emocionalmente.\n• Sensación de seguridad interior y mayor confianza en sí mismos.\n• Mayor presencia, comodidad corporal y conexión con otras personas.\n\nCada proceso es único, pero muchas personas descubren que dedicar un espacio al cuerpo aporta una forma más completa de cuidado y bienestar que mejora su calidad de vida."
+                "intro": "La investigación, junto con las experiencias de quienes participan, sugiere que la práctica de TCTSY puede contribuir a aliviar el malestar y a promover el bienestar físico y emocional de diversas maneras. Además, los estudios indican que esta práctica podría ayudar a restaurar el funcionamiento de ciertas áreas del cerebro afectadas por el trauma.\n\nQuienes participan suelen destacar:",
+                "items": [
+                  "Reducción de síntomas y mayor capacidad para manejarlos. Algunas personas incluso dejaron de cumplir los criterios para el diagnóstico de estrés postraumático tras la intervención con TCTSY.",
+                  "Escucha más clara de las señales y necesidades del cuerpo.",
+                  "Decisiones más conscientes frente a lo que sienten física y emocionalmente.",
+                  "Sensación de seguridad interior y mayor confianza en sí mismos.",
+                  "Mayor presencia, comodidad corporal y conexión con otras personas."
+                ],
+                "outro": "Cada proceso es único, pero muchas personas descubren que dedicar un espacio al cuerpo aporta una forma más completa de cuidado y bienestar que mejora su calidad de vida."
               },
               "target": {
                 "heading": "Puede ser especialmente útil para quienes:",
-                "text": "• Prefieren un entorno individual (1:1) en lugar de un grupo\n• No se sienten cómodas en los entornos de yoga tradicionales\n• Desean reconectar con su cuerpo de una manera segura y accesible\n• Están en un proceso de terapia hablada y buscan un enfoque complementario centrado en el cuerpo.\n• Prefieren una alternativa a la terapia hablada o un espacio de auto exploración y auto-cuidado seguro y accesible."
+                "items": [
+                  "Prefieren un entorno individual (1:1) en lugar de un grupo",
+                  "No se sienten cómodas en los entornos de yoga tradicionales",
+                  "Desean reconectar con su cuerpo de una manera segura y accesible",
+                  "Están en un proceso de terapia hablada y buscan un enfoque complementario centrado en el cuerpo",
+                  "Prefieren una alternativa a la terapia hablada o un espacio de auto exploración y auto-cuidado seguro y accesible"
+                ]
               },
               "ending": "Aunque la experiencia de cada persona es única, muchas descubren que incluir el cuerpo en el proceso de sanación añade una dimensión esencial al trabajo terapéutico enfocado al trauma.",
               "ctaButton": {
@@ -279,10 +338,32 @@
             },
             "gentleYoga": {
               "heading": "Gentle Yoga para Mujeres",
-              "intro": "Práctica guiada de yoga restaurativo para reconectar gradualmente con tu cuerpo a través de movimientos suaves, accesibles y conscientes, acompañados de trabajo de respiración, meditación y relajación. El objetivo de estas sesiones es ofrecerte un espacio de pausa, escucha y reconexión, favoreciendo la atención al presente, el descanso, la reducción del estrés y la conexión con tu bienestar y tu paz interior.\n\nEste es un espacio seguro y respetuoso, que invita a reconectar con tu cuerpo y escuchar tus necesidades, mientras te sientes apoyada en un grupo pequeño de mujeres, donde es posible compartir experiencias y ofrecer acompañamiento mutuo. Juntas exploramos movimiento, atención plena y la posibilidad de conexión y gozo.\n\n La parte física es especialmente amable y accesible, de manera que cada persona pueda participar de las formas corporales y movimientos. Además, se incorporan exploraciones de la respiración y propuestas de reflexión que podrás llevar contigo más allá de cada encuentro.Además, se incorporan exploraciones de la respiración y propuestas de reflexión que podrás llevar contigo más allá de cada encuentro.",
-              "format": "Estas son sesiones guiadas de 1 hora realizadas a través de Google Meet. Normalmente comenzamos y terminamos con un breve espacio de introspección, en el que se observa cómo se siente tu cuerpo y tu estado general. La participación en el grupo es totalmente opcional y voluntaria: puedes pasar palabra, encender o apagar la cámara y compartir solo lo que te resulte cómodo.\n\n• Grupos pequeños de 4-10 mujeres\n• No se requiere experiencia previa en yoga\n• No se requiere flexibilidad\n• Acceso a nuestra comunidad de WhatsApp",
-              "schedule": "**Grupos semanales:**\n\n• Martes, 20:00h (español): Inscripciones abiertas\n• Jueves, 20:00h (inglés): Únete a la lista de espera (empezará en cuanto se alcance el número mínimo de participantes)",
-              "benefits": "**Beneficios compartidos por participantes:**\n\n• Un espacio de reconexión y autocuidado\n• Sentirte más presente, relajada y con menos tensión o estres\n• Aprender prácticas que puedas llevar a tu vida diaria.\n• Sentirte arropada por otras mujeres",
+              "intro": "Práctica guiada de yoga restaurativo para reconectar gradualmente con tu cuerpo a través de movimientos suaves, accesibles y conscientes, acompañados de trabajo de respiración, meditación y relajación. El objetivo de estas sesiones es ofrecerte un espacio de pausa, escucha y reconexión, favoreciendo la atención al presente, el descanso, la reducción del estrés y la conexión con tu bienestar y tu paz interior.\n\nEste es un espacio seguro y respetuoso, que invita a reconectar con tu cuerpo y escuchar tus necesidades, mientras te sientes apoyada en un grupo pequeño de mujeres, donde es posible compartir experiencias y ofrecer acompañamiento mutuo. Juntas exploramos movimiento, atención plena y la posibilidad de conexión y gozo.\n\nLa parte física es especialmente amable y accesible, de manera que cada persona pueda participar de las formas corporales y movimientos. Además, se incorporan exploraciones de la respiración y propuestas de reflexión que podrás llevar contigo más allá de cada encuentro.",
+              "format": {
+                "text": "Estas son sesiones guiadas de 1 hora realizadas a través de Google Meet. Normalmente comenzamos y terminamos con un breve espacio de introspección, en el que se observa cómo se siente tu cuerpo y tu estado general. La participación en el grupo es totalmente opcional y voluntaria: puedes pasar palabra, encender o apagar la cámara y compartir solo lo que te resulte cómodo.",
+                "items": [
+                  "Grupos pequeños de 4-10 mujeres",
+                  "No se requiere experiencia previa en yoga",
+                  "No se requiere flexibilidad",
+                  "Acceso a nuestra comunidad de WhatsApp"
+                ]
+              },
+              "schedule": {
+                "heading": "Grupos semanales:",
+                "items": [
+                  "Martes, 20:00h (español): Inscripciones abiertas",
+                  "Jueves, 20:00h (inglés): Únete a la lista de espera (empezará en cuanto se alcance el número mínimo de participantes)"
+                ]
+              },
+              "benefits": {
+                "heading": "Beneficios compartidos por participantes:",
+                "items": [
+                  "Un espacio de reconexión y autocuidado",
+                  "Sentirte más presente, relajada y con menos tensión o estrés",
+                  "Aprender prácticas que puedas llevar a tu vida diaria",
+                  "Sentirte arropada por otras mujeres"
+                ]
+              },
               "ctaButton": {
                 "text": "Contáctame"
               }
@@ -320,7 +401,13 @@
                 },
                 {
                   "question": "¿Qué equipo necesito?",
-                  "answer": "Una silla y una esterilla de yoga o superficie similar.\n\nTambién puede ser útil tener:\n• Ropa cómoda\n• Almohadas o cojines\n• Una manta\n\nEstás invitada a usar cualquier cosa que apoye tu comodidad, seguridad y sensación de elección.\n\nSerás bienvenida a participar sentada en una silla, de pie o en el suelo, dependiendo de lo que te resulte más cómodo."
+                  "answer": "Una silla y una esterilla de yoga o superficie similar.\n\nTambién puede ser útil tener:",
+                  "items": [
+                    "Ropa cómoda",
+                    "Almohadas o cojines",
+                    "Una manta"
+                  ],
+                  "answerEnd": "Estás invitada a usar cualquier cosa que apoye tu comodidad, seguridad y sensación de elección.\n\nSerás bienvenida a participar sentada en una silla, de pie o en el suelo, dependiendo de lo que te resulte más cómodo."
                 }
               ]
             },
@@ -335,7 +422,7 @@
           "sections": {
             "bio": {
               "heading": "Bienvenid@!",
-              "text": "Este espacio nace de mi trayectoria personal y de mi vocación profesional acompañando a personas en diferentes etapas de sus vidas.\n\nMe formé en Trabajo Social en España y, durante la última década, he desarrollado mi carrera profesional entre España y el Reino Unido, donde vivo desde 2018. He trabajado en proyectos sociales, servicios de atención domiciliaria y servicios sociales, acompañando a personas y grupos con realidades muy diversas, marcadas por experiencias vitales complejas, momentos de cambio, crisis o exclusión.\n\nToda esta experiencia directa me ha permitido comprender cómo estas situaciones impactan no solo en nuestro entorno personal, familiar y social, sino profundamente en nuestro bienestar emocional, mental y físico.\n\nCon el tiempo he ido confirmando una realidad clara: nuestros cuerpos llevan la cuenta y se expresan. Pero cuando las señales del cuerpo se dejan de lado, el malestar puede cronificarse y sabotear nuestro bienestar en distintas áreas de nuestra vida. Pese a esto, siento que en muchos espacios de acompañamiento el trabajo corporal no siempre recibe la atención que merece o ni siquiera se integra.\n\nEsto me llevó a querer acompañar de manera más integral, combinando enfoques interdisciplinarios rigurosos que respeten la totalidad y necesidades de cada persona, poniendo el cuerpo y su sabiduría en el centro.\n\nSin embargo, también descubrí que muchos espacios o prácticas pueden resultar inseguros, intimidantes o excluyentes. Por ello, decidí formarme en Hatha Yoga (200h), buscar y desarrollar mi propia práctica y, posteriormente, capacitarme como facilitadora de Yoga Sensible al Trauma (TCTSY 300h) por el Center for Trauma & Embodiment.\n\nMi objetivo es poder acompañar a las personas en un espacio de yoga terapéutico accesible, donde compartimos el espacio de práctica y la oportunidad de crear un espacio seguro y accesible juntos para acompañarte a reconectar con tu cuerpo.\n\nMi manera de acompañar es cercana, sincera, sensible, honesta, llena de empatía y apoyo incondicional. Para mí, lo esencial es que sepas que tu experiencia es única.\n\nEstés donde estés en tu camino, te veo, te celebro y te honro. Aquí, toda tú eres bienvenida."
+              "text": "Este espacio nace de mi trayectoria personal y de mi vocación profesional acompañando a personas en diferentes etapas de sus vidas.\n\nMe formé en Trabajo Social en España y, durante la última década, he desarrollado mi carrera profesional entre España y el Reino Unido, donde vivo desde 2018. He trabajado en proyectos sociales, servicios de atención domiciliaria y servicios sociales, acompañando a personas y grupos con realidades muy diversas, marcadas por experiencias vitales complejas, momentos de cambio, crisis o exclusión. Toda esta experiencia directa me ha permitido comprender cómo estas situaciones impactan no solo en nuestro entorno personal, familiar y social, sino profundamente en nuestro bienestar emocional, mental y físico.\n\nCon el tiempo he ido confirmando una realidad clara: nuestros cuerpos llevan la cuenta y se expresan. Pero cuando las señales del cuerpo se dejan de lado, el malestar puede cronificarse y sabotear nuestro bienestar en distintas áreas de nuestra vida. Pese a esto, siento que en muchos espacios de acompañamiento el trabajo corporal no siempre recibe la atención que merece o ni siquiera se integra.\n\nEsto me llevó a querer acompañar de manera más integral, combinando enfoques interdisciplinarios rigurosos que respeten la totalidad y necesidades de cada persona, poniendo el cuerpo y su sabiduría en el centro. Sin embargo, también descubrí que muchos espacios o prácticas pueden resultar inseguros, intimidantes o excluyentes.\n\nPor ello, decidí formarme en Hatha Yoga (200h), buscar y desarrollar mi propia práctica y, posteriormente, capacitarme como facilitadora de Yoga Sensible al Trauma (TCTSY 300h) por el Center for Trauma & Embodiment. **Mi objetivo es poder acompañar a las personas en un espacio de yoga terapéutico accesible, donde compartimos el espacio de práctica y la oportunidad de crear un espacio seguro y accesible juntos para acompañarte a reconectar con tu cuerpo.\n\nMi manera de acompañar es cercana, sincera, sensible, honesta, llena de empatía y apoyo incondicional. Para mí, lo esencial es que sepas que tu experiencia es única; estés donde estés en tu camino, te veo, te celebro y te honro. Aquí, toda tú eres bienvenida.\n\nGracias por llegar hasta aquí. Si mi acompañamiento te resuena, o crees que mi enfoque puede ayudar a alguien a quien conoces o acompañas, será un honor para mí conectar."
             },
             "contact": {
               "heading": "Nuria Arbesú",

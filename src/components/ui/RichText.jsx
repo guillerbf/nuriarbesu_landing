@@ -5,6 +5,7 @@ import PropTypes from 'prop-types'
  * - Paragraphs (split by double newlines)
  * - Line breaks (single newlines within paragraphs)
  * - Bold text (**text**)
+ * - Links ([text](url))
  */
 function RichText({ text, className = '' }) {
   if (!text) return null
@@ -13,10 +14,26 @@ function RichText({ text, className = '' }) {
   const paragraphs = text.split(/\n\n+/)
 
   const renderFormattedText = (content) => {
-    // Handle bold text (**text**)
-    const parts = content.split(/(\*\*[^*]+\*\*)/)
+    // Handle links [text](url) and bold text (**text**)
+    const parts = content.split(/(\[[^\]]+\]\([^)]+\)|\*\*[^*]+\*\*)/)
 
     return parts.map((part, index) => {
+      // Handle links
+      const linkMatch = part.match(/^\[([^\]]+)\]\(([^)]+)\)$/)
+      if (linkMatch) {
+        return (
+          <a
+            key={index}
+            href={linkMatch[2]}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="underline hover:opacity-70"
+          >
+            {linkMatch[1]}
+          </a>
+        )
+      }
+      // Handle bold
       if (part.startsWith('**') && part.endsWith('**')) {
         return <strong key={index}>{part.slice(2, -2)}</strong>
       }
