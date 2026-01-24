@@ -72,7 +72,7 @@ function Header() {
         </Link>
 
         {/* Desktop Navigation Links */}
-        <div className="flex items-center gap-20">
+        <div className="flex items-center gap-10">
           <div className="hidden tablet:flex items-center gap-24">
             {t('navigation.links', { returnObjects: true }).map((link) => (
               <Link
@@ -86,8 +86,8 @@ function Header() {
             ))}
           </div>
 
-          {/* Language Switcher - Desktop */}
-          <div className="hidden tablet:block">
+          {/* Language Switcher - Always visible */}
+          <div className="z-50">
             <LanguageSwitcher />
           </div>
 
@@ -148,11 +148,6 @@ function Header() {
           >
             {t('navigation.ctaButton.text')}
           </a>
-
-          {/* Language Switcher - Mobile */}
-          <div className="mt-20">
-            <LanguageSwitcher />
-          </div>
         </div>
       </div>
     </header>
