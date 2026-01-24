@@ -69,7 +69,7 @@
               "description": "Trauma Center Trauma-Sensitive Yoga (TCTSY) is a well researched and evidence-based yoga intervention designed specifically to help people living with the impacts of trauma, including complex trauma, developmental trauma, post-traumatic stress disorder or complex PTSD.\n\nA methodology of the Center for Trauma and Embodiment (CFTE) at JRI, it is the only empirically validated yoga-based practice of its kind.\n\nIn our work together, you'll be invited to explore different body shapes and movements as a way to notice sensations and develop a more felt sense of your body. Throughout the session, choices are offered—not directives—supporting you in practicing agency, deciding how or whether you want to move in this moment.\n\nThe emphasis is not on achieving certain poses but on noticing your internal experience and choosing what feels right for you. This process supports rebuilding a safe, trusting relationship with the body.",
               "benefits": {
                 "heading": "Benefits Reported by Participants",
-                "intro": "Research and participant experiences indicate that TCTSY can support trauma recovery and self-care in a variety of ways. People often describe:",
+                "intro": "Research and participant experiences indicate that TCTSY can support trauma recovery and self-care in a variety of ways.",
                 "items": [
                   "Supports and helps reduce symptoms of PTSD, anxiety, and depression",
                   "Greater ability to listen to the body's signals and respond to its needs",
@@ -162,13 +162,8 @@
                 },
                 {
                   "question": "What equipment do I need?",
-                  "answer": "A chair and a yoga mat or a similar surface.\n\nYou may also find it helpful to have:",
-                  "items": [
-                    "Comfortable clothing",
-                    "Pillows or cushions",
-                    "A blanket"
-                  ],
-                  "answerEnd": "You're encouraged to use anything that supports your comfort, safety, and sense of choice.\n\nYou will be welcomed to participate seated on a chair, standing, or on the floor, depending on what feels most comfortable to you."
+                  "answer": "A chair and a yoga mat or a similar surface. You may also find it helpful to have:\n- Comfortable clothing.\n- Pillows or cushions.\n- A blanket\n\n",
+                  "answerEnd": "You're encouraged to use anything that supports your comfort, safety, and sense of choice. You will be welcomed to participate seated on a chair, standing, or on the floor, depending on what feels most comfortable to you."
                 }
               ]
             },
@@ -307,7 +302,7 @@
               "description": "Trauma Center Trauma-Sensitive Yoga (TCTSY) es una intervención de yoga ampliamente investigada y basada en evidencia, diseñada específicamente para ayudar a personas que sufren las consecuencias del trauma relacional, incluyendo el trauma complejo, el trauma del desarrollo y/o estrés postraumático. Desarrollado por el [Center for Trauma and Embodiment](https://www.healwithcfte.org/about#section-1698244960002) en EE.UU, es el único modelo de yoga terapéutico de este tipo validado empíricamente para tratar las consecuencias del trauma.\n\n Durante nuestras sesiones, te invitaré a explorar diferentes formas corporales y movimientos como una vía para prestar atención a tu cuerpo y a lo que pasa dentro de ti, notar sensaciones y favorecer el desarrollo de una relación amable con tu cuerpo. A lo largo de la sesión, se ofrecen opciones —no indicaciones— para apoyar tu autonomía, permitiéndote decidir en relación a lo que estés sintiendo en tu propio cuerpo. El énfasis no está en lograr una forma física específica, sino en notar tu experiencia interna y elegir lo que pueda ser adecuado para ti en cada momento.",
               "benefits": {
                 "heading": "Beneficios compartidos por participantes",
-                "intro": "La investigación, junto con las experiencias de quienes participan, sugiere que la práctica de TCTSY puede contribuir a aliviar el malestar y a promover el bienestar físico y emocional de diversas maneras. Además, los estudios indican que esta práctica podría ayudar a restaurar el funcionamiento de ciertas áreas del cerebro afectadas por el trauma.\n\nQuienes participan suelen destacar:",
+                "intro": "La investigación, junto con las experiencias de quienes participan, sugiere que la práctica de TCTSY puede contribuir a aliviar el malestar y a promover el bienestar físico y emocional de diversas maneras. Además, los estudios indican que esta práctica podría ayudar a restaurar el funcionamiento de ciertas áreas del cerebro afectadas por el trauma.",
                 "items": [
                   "Reducción de síntomas y mayor capacidad para manejarlos. Algunas personas incluso dejaron de cumplir los criterios para el diagnóstico de estrés postraumático tras la intervención con TCTSY.",
                   "Escucha más clara de las señales y necesidades del cuerpo.",
@@ -321,7 +316,6 @@
                 "heading": "Puede ser especialmente útil para quienes:",
                 "items": [
                   "Prefieren un entorno individual (1:1) en lugar de un grupo",
-                  "No se sienten cómodas en los entornos de yoga tradicionales",
                   "Desean reconectar con su cuerpo de una manera segura y accesible",
                   "Están en un proceso de terapia hablada y buscan un enfoque complementario centrado en el cuerpo",
                   "Prefieren una alternativa a la terapia hablada o un espacio de auto exploración y auto-cuidado seguro y accesible"
@@ -401,13 +395,8 @@
                 },
                 {
                   "question": "¿Qué equipo necesito?",
-                  "answer": "Una silla y una esterilla de yoga o superficie similar.\n\nTambién puede ser útil tener:",
-                  "items": [
-                    "Ropa cómoda",
-                    "Almohadas o cojines",
-                    "Una manta"
-                  ],
-                  "answerEnd": "Estás invitada a usar cualquier cosa que apoye tu comodidad, seguridad y sensación de elección.\n\nSerás bienvenida a participar sentada en una silla, de pie o en el suelo, dependiendo de lo que te resulte más cómodo."
+                  "answer": "Una silla y una esterilla de yoga o superficie similar. También puede ser útil tener:\n- Ropa cómoda\n- Almohadas o cojines\n- Una manta\n\n",
+                  "answerEnd": "Puedes usar cualquier cosa que apoye tu comodidad, seguridad y sensación de elección. Serás bienvenida a participar sentada en una silla, de pie o en el suelo, dependiendo de lo que te resulte más cómodo."
                 }
               ]
             },

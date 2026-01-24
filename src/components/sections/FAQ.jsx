@@ -17,7 +17,7 @@ function FAQItem({ question, answer, items, answerEnd, isOpen, onClick }) {
         <div className="mt-12 pb-12">
           <RichText text={answer} className="text-lato-regular" />
           {items && items.length > 0 && (
-            <ul className="list-disc pl-24 my-16 space-y-8">
+            <ul className="list-disc pl-24 my-10 space-y-8">
               {items.map((item, index) => (
                 <li key={index} className="text-lato-regular">{item}</li>
               ))}

@@ -17,46 +17,62 @@ function GentleYoga() {
           {t('pages.home.sections.gentleYoga.heading')}
         </h2>
 
-        <RichText
-          text={t('pages.home.sections.gentleYoga.intro')}
-          className="text-lato-regular mb-24"
-        />
+        {/* Two-column layout: Intro+Format left, Schedule+Benefits right */}
+        <div className="flex flex-col desktop:flex-row gap-32 desktop:gap-40 mb-32">
+          {/* Left column - Intro & Format */}
+          <div className="desktop:w-1/2">
+            <RichText
+              text={t('pages.home.sections.gentleYoga.intro')}
+              className="text-lato-regular mb-24"
+            />
 
-        {/* Format */}
-        <div className="mb-24">
-          <RichText
-            text={t('pages.home.sections.gentleYoga.format.text')}
-            className="text-lato-regular mb-4"
-          />
-          <ul className="list-disc pl-24 space-y-8">
-            {formatItems.map((item, index) => (
-              <li key={index} className="text-lato-regular">{item}</li>
-            ))}
-          </ul>
-        </div>
+            {/* Format details */}
+            <RichText
+              text={t('pages.home.sections.gentleYoga.format.text')}
+              className="text-lato-regular mb-12"
+            />
+            <ul className="space-y-5">
+              {formatItems.map((item, index) => (
+                <li key={index} className="text-lato-regular flex items-start gap-12">
+                  <span className="text-sage mt-1 flex-shrink-0">*</span>
+                  <span>{item}</span>
+                </li>
+              ))}
+            </ul>
+          </div>
 
-        {/* Schedule */}
-        <div className="mb-24">
-          <h3 className="text-lato-bold text-lg mb-12">
-            {t('pages.home.sections.gentleYoga.schedule.heading')}
-          </h3>
-          <ul className="list-disc pl-24 space-y-8">
-            {scheduleItems.map((item, index) => (
-              <li key={index} className="text-lato-regular">{item}</li>
-            ))}
-          </ul>
-        </div>
+          {/* Right column - Schedule & Benefits boxes */}
+          <div className="desktop:w-1/2 flex flex-col gap-24">
+            {/* Schedule box */}
+            <div className="bg-sage/10 rounded-md p-24">
+              <h3 className="text-lato-bold text-xl">
+                {t('pages.home.sections.gentleYoga.schedule.heading')}
+              </h3>
+              <ul className="space-y-12">
+                {scheduleItems.map((item, index) => (
+                  <li key={index} className="text-lato-regular flex items-start gap-12">
+                    <span className="text-sage mt-1 flex-shrink-0">&#8594;</span>
+                    <span>{item}</span>
+                  </li>
+                ))}
+              </ul>
+            </div>
 
-        {/* Benefits */}
-        <div className="mb-24">
-          <h3 className="text-lato-bold text-lg mb-12">
-            {t('pages.home.sections.gentleYoga.benefits.heading')}
-          </h3>
-          <ul className="list-disc pl-24 space-y-8">
-            {benefitsItems.map((item, index) => (
-              <li key={index} className="text-lato-regular">{item}</li>
-            ))}
-          </ul>
+            {/* Benefits box */}
+            <div className="bg-beige rounded-md p-24">
+              <h3 className="text-lato-bold text-xl">
+                {t('pages.home.sections.gentleYoga.benefits.heading')}
+              </h3>
+              <ul className="space-y-12">
+                {benefitsItems.map((item, index) => (
+                  <li key={index} className="text-lato-regular flex items-start gap-12">
+                    <span className="text-sage mt-1 flex-shrink-0">&#10003;</span>
+                    <span>{item}</span>
+                  </li>
+                ))}
+              </ul>
+            </div>
+          </div>
         </div>
 
         <Button

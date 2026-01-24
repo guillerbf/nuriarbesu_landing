@@ -67,7 +67,7 @@
 /* Custom component styles */
 @layer components {
   .btn-primary {
-    @apply bg-button-primary text-white rounded-sm px-32 py-12 text-base font-lato;
+    @apply bg-button-primary text-white rounded-sm px-32 py-12 text-lg font-lato;
     @apply hover:bg-button-primary-hover transition-colors duration-normal;
     height: 40px;
     display: inline-flex;
