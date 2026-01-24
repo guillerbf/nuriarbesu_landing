@@ -19,6 +19,8 @@ i18n
   .init({
     resources,
     fallbackLng: 'en',
+    supportedLngs: ['en', 'es'],
+    load: 'languageOnly', // Load 'en' instead of 'en-GB'
     defaultNS: 'translation',
 
     interpolation: {
@@ -30,6 +32,7 @@ i18n
       caches: ['localStorage'],
       lookupQuerystring: 'lang',
       lookupLocalStorage: 'i18nextLng',
+      convertDetectedLanguage: (lng) => lng.split('-')[0] // Convert 'en-GB' to 'en'
     }
   })
 
