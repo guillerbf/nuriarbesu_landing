@@ -28,6 +28,16 @@ function TCTSYSection() {
               className="text-lato-regular"
             />
           </div>
+
+          <div className="mt-20">
+            <text className="text-lato-bold mb-10">
+              {t('pages.home.sections.tctsySection.target.heading')}
+            </text>
+            <RichText
+              text={t('pages.home.sections.tctsySection.target.text')}
+              className="text-lato-regular"
+            />
+          </div>
           <RichText
             text={t('pages.home.sections.tctsySection.ending')}
             className="text-lato-regular"
